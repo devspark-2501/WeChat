@@ -65,6 +65,7 @@ export default function Home() {
         )}
 
         <form onSubmit={handleSubmit} className="space-y-4">
+          
           {!isLogin && (
             <div>
               <label className="block text-[11px] font-mono text-zinc-400 uppercase tracking-wider mb-1.5">
